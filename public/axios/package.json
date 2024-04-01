@@ -6,9 +6,9 @@
   "types": "index.d.ts",
   "scripts": {
     "test": "grunt test && dtslint",
-    "start": "node ./sandbox/server.js",
+    "start": "node init && node ./sandbox/server.js",
     "preversion": "grunt version && npm test",
-    "build": "NODE_ENV=production grunt build",
+    "build": "node init && NODE_ENV=production grunt build",
     "examples": "node ./examples/server.js",
     "coveralls": "cat coverage/lcov.info | ./node_modules/coveralls/bin/coveralls.js",
     "fix": "eslint --fix lib/**/*.js"
